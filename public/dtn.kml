@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>المحيطات الفلاحية</name>
+    <description>محيطات فلاحية في المنطقة الجنوبية لولاية خنشلة</description>
+    <Style id="agricultural-area">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/parks.png</href>
+        </Icon>
+      </IconStyle>
+      <LineStyle>
+        <color>ff00aa00</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>7f00ff00</color>
+      </PolyStyle>
+    </Style>
+    <Placemark>
+      <name>محيط الواحات</name>
+      <description>محيط زراعي في المنطقة الجنوبية</description>
+      <styleUrl>#agricultural-area</styleUrl>
+      <Point>
+        <coordinates>3.2,34.5,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>محيط السهول</name>
+      <description>محيط زراعي للحيازة على الملكية العقارية</description>
+      <styleUrl>#agricultural-area</styleUrl>
+      <Point>
+        <coordinates>3.3,34.6,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>محيط الجنوب</name>
+      <description>محيط امتياز كبير في أقصى الجنوب</description>
+      <styleUrl>#agricultural-area</styleUrl>
+      <Point>
+        <coordinates>3.4,34.7,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>محيط الشرق</name>
+      <description>محيط حيازة في المنطقة الشرقية</description>
+      <styleUrl>#agricultural-area</styleUrl>
+      <Point>
+        <coordinates>3.5,34.8,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>محيط الغرب</name>
+      <description>محيط امتياز في المنطقة الغربية</description>
+      <styleUrl>#agricultural-area</styleUrl>
+      <Point>
+        <coordinates>3.6,34.9,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
